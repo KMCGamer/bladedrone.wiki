@@ -1,0 +1,10 @@
+### May 7th 2018: 
+Changed flexbox to css grid. Trying to get everything lined up.
+
+### May 6th 2018: 
+Populated the database with gun statistics and skin information. Cards now show a picture of the gun along with its name and category. Also implemented queries, although I don't think its implement properly quite yet. Also ditched material bootstrap for a theme off of bootswatch.com called [Materia](https://bootswatch.com/materia/).
+
+<p align="center"><img align="center" src="https://user-images.githubusercontent.com/6385983/39703344-cb772414-51d5-11e8-998c-28e487f42512.png" alt="Early guns page mockup" height="75%" width="75%" ></p>
+
+### May 5th 2018: 
+Set up the work station. Started the project and taking my time to learn the environment. Trying to pick a CSS framework.
