@@ -1,3 +1,6 @@
+### May 8th 2018:
+Created wiki pages refining the database schema and explaining the file naming convention for skins. 
+
 ### May 7th 2018: 
 Changed flexbox to css grid. Trying to get everything lined up.
 
