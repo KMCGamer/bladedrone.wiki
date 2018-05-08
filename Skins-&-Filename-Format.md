@@ -2,14 +2,18 @@
 
 ## Filename Format
 
-All image files follow the `item_AB_CDEFG` format where A, B, C, D, E, F and G are all numbers. All images in the primary category (AB = "00") following the following format (No other categories follow this format):
+All image files follow the `item_AB_CDEFG` format where A, B, C, D, E, F and G are all numbers. All images in the Primary category (AB = "00") follow the following format:
 
 * **AB:** The category of item.
 * **C:** Rarity (or level) 
 * **DE:** The skin id (skinId).
 * **FG:** The weapon id (weaponId).
 
+No other categories follow this format. 
+
 ## Codes
+The codes for C, DE, and FG are for the Primary category (AB = 00) only.
+
 ### Categories (AB)
 * 00 - Primary
 * 01 - Secondary
@@ -82,7 +86,7 @@ All image files follow the `item_AB_CDEFG` format where A, B, C, D, E, F and G a
 * 14 - HK417
 * 15 - TAR-21
 * 16 - MSBS 556B
-* 17 - MP7A1 (Also training M4 when no skin)
+* 17 - MP7A1
 * 18 - P90 TR
 * 19 - PP-90M1
 * 20 - MP5 A5
@@ -101,9 +105,9 @@ All image files follow the `item_AB_CDEFG` format where A, B, C, D, E, F and G a
 * 33 - PSG
 * 34 - AN-94
 * 35 - LWRC 45
-* ZZ - Training M4 (See [Training M4](https://github.com/KMCGamer/bladedrone/wiki/Skins-%26-Filename-Format#training-m4))
+* ZZ - Training M4 (See [Training M4](#training-m4))
 	
 ## Training M4
 The Training M4 is a special gun because it is not technically a gun you can equip yourself. In order to use the Training M4, you must let a weapon degrade completely, and use that gun in game. When you try to use a complete broken gun, it will be switched out for the Training M4.
 
-The Training M4 has no visible stats (other than maybe ammo and magSize), and it also does not have any skins. Since the Training M4 does not follow the weaponId system, I have gone ahead and given it an weaponId of "ZZ". This is to avoid conflicts further down the road when new guns/skins are added to the game.
+The Training M4 has no visible stats (other than maybe ammo and magSize), and it also does not have any skins. Since the Training M4 does not follow the weaponId system, I have gone ahead and given it an weaponId of "ZZ". This is to avoid naming conflicts further down the road when new guns/skins are added to the game.
