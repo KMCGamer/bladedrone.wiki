@@ -70,6 +70,7 @@ The codes for C, DE, and FG are for the Primary category (AB = 00) only.
   * They're honestly all over the place, there is no system (that I've found).
 
 ### Weapon Ids (FG)
+#### Primary (AB = 00)
 * M4 - Training M4 (See [Training M4](#training-m4))
 * 01 - AK-12
 * 02 - G36C
@@ -106,6 +107,18 @@ The codes for C, DE, and FG are for the Primary category (AB = 00) only.
 * 33 - PSG
 * 34 - AN-94
 * 35 - LWRC 45
+
+#### Secondary (AB = 01)
+* 36 - TAC-OPS
+* 37 - Python
+* 38 - Desert Eagle
+* 39 - Jackhammer
+* 40 - SPAS-12
+* 41 - KARD
+* 42 - Combat Crossbow
+* 43 - Px4 Storm
+* 44 - EMP Launcher
+* 45 - M320 GLM
 	
 ## Training M4
 The Training M4 is a special gun because it is not technically a gun you can equip yourself. In order to use the Training M4, you must let a weapon degrade completely, and use that gun in game. When you try to use a complete broken gun, it will be switched out for the Training M4.
