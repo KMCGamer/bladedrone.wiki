@@ -97,7 +97,7 @@ The codes for C, DE, and FG are for the Primary category (AB = 00) only.
 * 24 - MP9
 * 25 - DSR-1
 * 26 - SVD
-* 27 - Blaser r(3
+* 27 - Blaser R93
 * 28 - CF-X50
 * 29 - Ultimax 100
 * 30 - MG3
