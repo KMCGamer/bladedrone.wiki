@@ -110,4 +110,4 @@ The codes for C, DE, and FG are for the Primary category (AB = 00) only.
 ## Training M4
 The Training M4 is a special gun because it is not technically a gun you can equip yourself. In order to use the Training M4, you must let a weapon degrade completely, and use that gun in game. When you try to use a complete broken gun, it will be switched out for the Training M4.
 
-The Training M4 has no visible stats (other than maybe ammo and magSize), and it also does not have any skins. Since the Training M4 does not follow the weaponId system, I have gone ahead and given it an weaponId of "ZZ". This is to avoid naming conflicts further down the road when new guns/skins are added to the game.
+The Training M4 has no visible stats (other than maybe ammo and magSize), and it also does not have any skins. Since the Training M4 does not follow the weaponId system, I have gone ahead and given it an weaponId of "M4". This is to avoid naming conflicts further down the road when new guns/skins are added to the game.
