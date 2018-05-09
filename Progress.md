@@ -1,5 +1,7 @@
 ### May 8th 2018:
-Created wiki pages refining the database schema and explaining the file naming convention for skins. 
+Created wiki pages refining the database schema and explaining the file naming convention for skins. Also made a cool logo for the project. Could use a little more editing, theres a little too much shadow. The artwork is straight from the game. 
+
+<p align="center"><img src="https://user-images.githubusercontent.com/6385983/39795143-297f5436-531c-11e8-858f-4c336a5b1cfa.png" height=200px" width="200px"/></p>
 
 ### May 7th 2018: 
 Changed flexbox to css grid. Trying to get everything lined up.
