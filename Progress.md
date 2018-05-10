@@ -1,3 +1,8 @@
+### May 10th 2018:
+Created a table view for weapons and added font-awesome.
+
+<p align="center"><img align="center" src="https://user-images.githubusercontent.com/6385983/39871893-44a086e0-5434-11e8-93e0-a18d58eae45c.png" alt="Early guns page mockup" height="75%" width="75%" ></p>
+
 ### May 8th 2018:
 Created wiki pages refining the database schema and explaining the file naming convention for skins. Also made a cool logo for the project. Could use a little more editing, theres a little too much shadow. The artwork is straight from the game. 
 
