@@ -34,4 +34,4 @@ The `skins` collection contains all information regarding skins, their names, an
 | rarity | Rareness of the skin         |  String  |
 | skinId | Skin id                      |  String  |
 
-**Rarities:** "Common", "Uncommon", "Advanced", "Special", "Rare", "Epic".
+**Rarities:** "Unknown", "Common", "Uncommon", "Advanced", "Special", "Rare", "Epic".
