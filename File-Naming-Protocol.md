@@ -46,8 +46,8 @@ The codes for C, DE, and FG are for the Primary category (AB = 00) only.
 
 ### Rarities (C)
 * 0: The base skin (or no skin).
-* 2: All skins less than or equal to "Advanced" (Common, Uncommon, Advanced).
-* 3: All skins above "Advanced" (Special, Rare, Epic, Unknown).
+* 2: Skins that apply to most or all weapons.
+* 3: Skins that are only for a select few.
 
 ### Skin Ids (DE)
 * Non Special Skins: 
