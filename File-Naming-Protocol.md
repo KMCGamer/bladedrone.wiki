@@ -46,11 +46,11 @@ The codes for C, DE, and FG are for the Primary category (AB = 00) only.
 
 ### Rarities (C)
 * 0: The base skin (or no skin).
-* 2: All skins except except legendary.
-* 3: Legendary skins. 
+* 2: All skins less than or equal to "Advanced" (Common, Uncommon, Advanced).
+* 3: All skins above "Advanced" (Special, Rare, Epic, Unknown).
 
 ### Skin Ids (DE)
-* Non Legendary Skins: 
+* Non Special Skins: 
   * 00 - Woodland
   * 01 - Digital
   * 02 - Desert
@@ -66,7 +66,7 @@ The codes for C, DE, and FG are for the Primary category (AB = 00) only.
   * 12 - Gold (and some outliers not in game)
   * 13 - Rainbow (not in game)
   * 14 - Cartoon && Zigzag (and Naver skin outliers)
-* Legendary Skins:
+* Special Skins:
   * They're honestly all over the place, there is no system (that I've found).
 
 ### Weapon Ids (FG)
@@ -123,4 +123,4 @@ The codes for C, DE, and FG are for the Primary category (AB = 00) only.
 ## Training M4
 The Training M4 is a special gun because it is not technically a gun you can equip yourself. In order to use the Training M4, you must let a weapon degrade completely, and use that gun in game. When you try to use a complete broken gun, it will be switched out for the Training M4.
 
-The Training M4 has no visible stats (other than maybe ammo and magSize), and it also does not have any skins. Since the Training M4 does not follow the weaponId system, I have gone ahead and given it an weaponId of "M4". This is to avoid naming conflicts further down the road when new guns/skins are added to the game.
+The Training M4 does not have any skins. Since the Training M4 does not follow the weaponId system, I have gone ahead and given it an weaponId of "M4". This is to avoid naming conflicts further down the road when new guns/skins are added to the game.
