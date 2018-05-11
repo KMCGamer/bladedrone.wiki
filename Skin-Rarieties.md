@@ -6,3 +6,4 @@
 4. **Advanced:** Blue
 5. **Uncommon:** Green
 6. **Common:** Black
+7. **Unknown:** Grey (skin is unavailable in-game)
