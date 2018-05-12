@@ -1,3 +1,6 @@
+### May 12th 2018:
+Put the table view into its own component. Working on individual weapon pages soon.
+
 ### May 10th 2018:
 Created a table view for weapons and added font-awesome.
 
