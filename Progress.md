@@ -1,7 +1,7 @@
 ### May 13th 2018:
 Put the weapon type into a tabular view, also fixed the querying, although I still think it can be done better. Need to look into caching the data you already have to that my servers don't get slammed with requests.
 
-<p align="center"><img align="center" src="https://user-images.githubusercontent.com/6385983/39998343-c9e58a4a-5753-11e8-8891-f313bd684735.png" alt="tab view for weapons" ></p>
+<p align="center"><img align="center" src="https://user-images.githubusercontent.com/6385983/39998343-c9e58a4a-5753-11e8-8891-f313bd684735.png" alt="tab view for weapons" width="75%" height="75%"></p>
 
 ### May 12th 2018:
 Put the table view into its own component. Working on individual weapon pages soon.
