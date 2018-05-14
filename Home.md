@@ -1,1 +1,1 @@
-<p align="center"><img src="https://user-images.githubusercontent.com/6385983/39795143-297f5436-531c-11e8-858f-4c336a5b1cfa.png"/></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/6385983/39973411-bdd554e4-56ed-11e8-87bf-e374c4b3962c.png"/></p>
