@@ -1,3 +1,8 @@
+### May 15th 2018:
+* Fixed the way that the table works and sorts. Now, when you click on a table header, it will sort ascending first, then descending. Also, a default sort method is applied to the table. This makes it easier to read the table when multiple values of the same sort method are the same. For example, if 10 different guns have the same damage, they will then be sorted alphabetically by name (the `defaultSort`).
+* Created the `unCamelCase` pipe to help change keys like `fireRate` to "fire Rate".
+* Moved all models to `app/models/`
+
 ### May 14th 2018:
 Early implementation of the weapon page. Shows the stats and description of the gun. The dropdown will be to select skins to view (not currently implemented). Its kinda ugly at the moment, but it works. Fixed the querying to be in a place where I think it will be okay for a bit.
 
