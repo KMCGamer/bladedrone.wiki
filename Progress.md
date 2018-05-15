@@ -1,3 +1,8 @@
+### May 14th 2018:
+Early implementation of the weapon page. Shows the stats and description of the gun. The dropdown will be to select skins to view (not currently implemented). Its kinda ugly at the moment, but it works. Fixed the querying to be in a place where I think it will be okay for a bit.
+
+<p align="center"><img align="center" src="https://user-images.githubusercontent.com/6385983/40031613-84e8c0d6-57be-11e8-9538-07ddf1b52360.png" alt="weapon page" width="75%" height="75%"></p>
+
 ### May 13th 2018:
 Put the weapon type into a tabular view, also fixed the querying, although I still think it can be done better. Need to look into caching the data you already have to that my servers don't get slammed with requests.
 
