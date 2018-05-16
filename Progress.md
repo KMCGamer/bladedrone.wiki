@@ -1,3 +1,9 @@
+### May 16th 2018:
+* Finished an early implementation of the skin picker. Users can click on the dropdown and select from a number of skins. The skins are sorted by rarity, and are color coded for the most part. The dropdown is fairly large due to the sheer amount of skins available for each gun, so in the future it would be nice to be able to scroll through the skins instead.
+
+<p align="center"><img align="center" src="https://user-images.githubusercontent.com/6385983/40134841-9987964e-5911-11e8-9b01-77bf7eb748a1.png" alt="weapon page" height="400px"></p>
+
+
 ### May 15th 2018:
 * Fixed the way that the table works and sorts. Now, when you click on a table header, it will sort ascending first, then descending. Also, a default sort method is applied to the table. This makes it easier to read the table when multiple values of the same sort method are the same. For example, if 10 different guns have the same damage, they will then be sorted alphabetically by name (the `defaultSort`).
 * Created the `unCamelCase` pipe to help change keys like `fireRate` to "fire Rate".
