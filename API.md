@@ -9,8 +9,8 @@ Weapon routes are preceded by `/weapons`.
 * `/:name` - returns JSON of a weapon with that name.
 
 ### Queries
-* `?type=` - returns JSON weapons of that type.
-* `?category=` - returns JSON weapons of that category.
+* `?type=` - returns JSON of weapons of that type.
+* `?category=` - returns JSON of weapons of that category.
 
 ## Skins
 Skin routes are preceded by `/skins`.
